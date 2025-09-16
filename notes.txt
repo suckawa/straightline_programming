@@ -1,0 +1,105 @@
+1. For each problem, state its goal in your own words and describe your approach to solve the 
+problem along with any issues you encountered and if/how you managed to solve those issues.
+
+[Problem 1 (Name and Age)]
+
+Goal: To accept name and age as command-line strings
+
+Approach: Declare name and age as command-line variables, and set the message.
+
+[Problem 2 (Greet Three)]
+
+Goal: To get three names and great them by the last name (3) to the first name (1)
+
+Approach: Same as name and age basically but this time 3 command line variables
+
+[Problem 3 (Day of the Week)]
+
+Goal: To get the day of the week by declaring integers of month day and year
+
+Approach: create 3 command line integers and I then converted the math into code, took some trial and error though
+
+[Problem 4 (Three Sort)]
+
+Goal: Get 3 command-line variable integers and sort them by min and max
+
+Approach: craeted 3 command-line varibles and sorted numbers by min and max.
+
+[Problem 5 (Body Mass Index)]
+
+Goal: Get the BMI with floats instead of int
+
+Approach: got 2 floats and then converted the equation into "bmi"
+
+[Problem 6 (Wind Chill)]
+
+Goal:  Calculate wind chill with 2 floats
+
+Approach: made 2 floats and converted the math problem to code
+
+[Problem 7 (Gravitational Force)]
+
+Goal: Receive 3 floats and set G's value and calculate gravitational force
+
+Approach: Made 3 floats and then I set G's value to what was on the powerpoint, then I converted the equation to code.
+
+[Problem 8 (Gambler's Ruin)]
+
+Goal: 2 integers and 1 float and you have to then define "q", then create a probability value with the first two integers with a math equation.
+
+Approach: I created the 2 integers and 1 float and then I defined q, then I converted the math equation in the powerpoint , then I seperated p1 and p2 strings as a seperate "message" variable
+
+[Problem 9 (Waiting Time)]
+
+Goal: Create 2 floats and set probability value with "e"
+
+Approach: I created 2 floats and was confused because "e" wasn't defined, but I noticed the "import math" so I then look through it and figured out I can use math.e and then I converted the equation as usual
+
+[Problem 10 (Cartesian Coordinates)]
+
+Goal: 2 floats, and x and y need to be cartesian values so the answer needs to be in radians.
+
+Approach: I wasn't familiar with the math.radians at first, so I looked around and played around with it until I finally noticed that I had to convert the degrees to radians.
+
+[Problem 11 (Great Circle Distance)]
+
+Goal: Receive 4 floats that then have to be converted to radians, then convert the math equation.
+
+Approach: I did the 4 floats as usual, then converted everything to radians, I noticed arccos so I tried math.acos and it worked.
+
+[Problem 12 (Snell's Law)]
+
+Goal: Receive 3 floats , then convert t1 to radians, then get the angle of refraction.
+
+Approach: so I created the 3 floats as usual and converted t1 to radians, then when I converted the math equation I reread and saw that it asked for the angle of refraction, so I then converted it to degrees.
+
+[Problem 13 (Uniform Random Numbers)]
+
+Goal: To get random numbers from 2 command line inputs
+
+Approach: I made 2 integer command line variables, and then used uniformFloat as the randomizer when I noticed stdrandom was imported and looked through that to find uniformInt at first, but it didn't work so I used uniformFloat and it worked instead, then I imported the math and made a message variable that added it all together in a single string.
+
+[Problem 14 (Die Roll)]
+
+Goal: Die roll to get random numbers added together
+
+Approach: I created 2 integer command-line variables, then I noticed a new library called stdrandom, so I right clicked on it and looked inside and found that stdrandom.uniformInt works so I tried that and it worked out
+
+[Problem 15 (Triangle Inequality)]
+
+Goal: Create a boolean to set expr value as True if certain conditions are met and false otherwise.
+
+Approach: I thought of doing an if statement because that's what I was taught beforehand, took a little bit to figure it out had to use google a little bit but I managed to come out with the correct output.
+
+2. Did you receive any help? List the sources along with a short description of the help received.
+
+Source                               Help Received
+------                               -------------
+
+Luis                                 Problems 1-5 and some math calculating stuff
+google                               Figuring out if statements again
+
+3. List any other comments here. Feel free to provide any feedback on how much you learned from
+doing the assignment, and whether you enjoyed doing it.
+
+I learned a lot from this assignment and I actually had a lot of fun doing it solving problems.
